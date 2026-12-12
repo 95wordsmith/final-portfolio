@@ -198,7 +198,8 @@ export default function Home() {
         <SectionHead num="04" title="Leadership and delivery" id="leadership-h" />
         <p className="section-intro">
           I have led teams in both halves of my career: designers, developers and consultants on client software,
-          and contributor pods producing data for AI labs. This is how I run the second kind.
+          and contributor teams producing data for AI labs. There I started with pods of up to 8 and went on to
+          calibrate the output of teams of up to 80, depending on the project. This is how I run that work.
         </p>
         <ul className="plain-list">
           {delivery.map((d) => (

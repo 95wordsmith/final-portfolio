@@ -8,7 +8,7 @@
     "linkedin": "linkedin.com/in/anthonyattakonadu",
     "github": "github.com/95wordsmith"
   },
-  "summary": "AI engineer and team lead with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environment tasks for AI agents and coding models from frontier AI labs, and leading the contributor teams that deliver them. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
+  "summary": "AI engineer and team lead with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environment tasks for AI agents and coding models from frontier AI labs, and leading and calibrating contributor teams of up to 80. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
   "skills": [
     {
       "group": "Training and data",
@@ -45,7 +45,7 @@
         "Authored multi-turn ReAct trajectories (reason, tool call, observation) for SFT of tool-using and web agents, including WebArena-style and OSWorld-style environments, with every final claim traceable to an executed tool output.",
         "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating genuine agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
         "Evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions (including correctness, instruction following, honesty and safety) to produce ranking data for reward-model training.",
-        "Led multiple contributor teams delivering training data and evaluation tasks: scoped work with client research teams, onboarded contributors, calibrated output through reviewer and calibrator quality gates, and submitted deliveries."
+        "Led contributor teams across projects, from pods of up to 8 to calibrating the output of teams of up to 80: scoped work with client research teams, onboarded contributors, and ran reviewer and calibrator quality gates through to delivery."
       ]
     },
     {

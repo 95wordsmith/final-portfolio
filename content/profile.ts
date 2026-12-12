@@ -36,7 +36,7 @@ export const experience: Role[] = [
     start: "Sep 2024",
     end: "Present",
     summary:
-      "Training data, evaluations and RL environments for models built by frontier AI labs. I write the tasks, the verifiers and the playbooks with the labs’ research teams, and I lead and calibrate the contributor teams that deliver them.",
+      "Training data, evaluations and RL environments for models built by frontier AI labs. I write the tasks, the verifiers and the playbooks with the labs’ research teams, and I lead and calibrate the contributor teams that deliver them: pods of up to 8 at first, later teams of up to 80.",
   },
   {
     title: "Senior Software Engineer",
