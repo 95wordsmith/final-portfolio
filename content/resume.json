@@ -39,12 +39,12 @@
       "start": "Sep 2024",
       "end": "Present",
       "bullets": [
-        "Built supervised fine-tuning (SFT) datasets from open-source repositories for a frontier lab's code assistant; wrote the Dockerfiles and 5+ unit tests per sample, which pass on the reference solution and fail on the model's flawed attempt.",
-        "Engineered RL environment tasks for tool-using agents on simulated enterprise platforms; wrote the SQL state verifier scripts, tool-call sequence validators, JSON test harnesses and supporting tooling that score runs on final database state.",
+        "Built supervised fine-tuning (SFT) samples in Python and JavaScript/TypeScript from open-source repositories for a frontier lab's code assistant; each ships as a Docker image with 5+ unit tests that pass on the reference solution and fail on the model's flawed attempt.",
+        "Built RL environment tasks for tool-using agents on simulated enterprise platforms as part of the project team: golden trajectories, SQL state verifiers, tool-call sequence validators and JSON test harnesses that score runs on final database state.",
         "Designed the grading rubrics that human reviewers and LLM judges use to score agent runs: each check is yes or no, verifiable from the response alone, and tagged to one of 6 capability areas in a two-level failure taxonomy.",
         "Authored multi-turn ReAct trajectories (reason, tool call, observation) for SFT of tool-using and web agents, including WebArena-style and OSWorld-style environments, with every final claim traceable to an executed tool output.",
         "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating genuine agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
-        "Evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions (including correctness, instruction following, honesty and safety) to produce ranking data for reward-model training.",
+        "Contributed Python and JavaScript/TypeScript tasks to SWE-style benchmarks and evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions to produce ranking data for reward-model training.",
         "Led contributor teams across projects, from pods of up to 8 to calibrating the output of teams of up to 80: scoped work with client research teams, onboarded contributors, and ran reviewer and calibrator quality gates through to delivery."
       ]
     },

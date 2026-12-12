@@ -36,6 +36,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         <h1>{c.title}</h1>
         <p className="lede">{c.outcome}</p>
         {c.status ? <p className="status note-status">{c.status}</p> : null}
+        {c.team ? <p className="mono muted note-status">{c.team}</p> : null}
         <dl className="facts">
           <div>
             <dt>Lifecycle stage</dt>

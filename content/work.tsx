@@ -20,19 +20,22 @@ export type CaseStudy = {
   period: string;
   stack: string[];
   status?: string;
+  /** Shown under the lede. Client projects were team efforts. */
+  team?: string;
   sections: { heading: string; body: ReactNode }[];
 };
 
 export const caseStudies: CaseStudy[] = [
   {
     slug: "fine-tuning-data-code-assistant",
+    team: "Team project. This page covers the method and the parts I worked on.",
     stage: "Data and training",
     title: "Fine-tuning data for a code assistant, verified by execution",
     outcome:
       "Training samples cut from real repositories, each one shipped with tests that pass on the reference solution and fail on the model’s own flawed attempt.",
     role: "Dataset author, then reviewer and pod lead",
     period: "2024 to 2025",
-    stack: ["Python", "JavaScript", "Java", "Go", "Docker", "unit-test frameworks"],
+    stack: ["Python", "JavaScript/TypeScript", "Docker", "unit-test frameworks"],
     sections: [
       {
         heading: "Context",
@@ -155,6 +158,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "agent-trajectories-tool-use",
+    team: "Team project. This page covers the method and the parts I worked on.",
     stage: "Data and training",
     title: "Agent trajectories that teach tool use, one grounded step at a time",
     outcome:
@@ -281,13 +285,14 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "rubrics-and-agent-evals",
+    team: "Team project. This page covers the method and the parts I worked on.",
     stage: "Evaluation",
     title: "Rubrics and evaluations that say why an agent failed",
     outcome:
       "Binary rubrics tied to a two-level failure taxonomy, calibrated by repeated runs, so a failed task points at a specific weakness.",
     role: "Eval and rubric designer, rater on coding-agent runs, reviewer",
     period: "2025 to 2026",
-    stack: ["rubric design", "LLM-as-judge", "pass@k", "SWE-style tasks", "terminal-style tasks"],
+    stack: ["rubric design", "LLM-as-judge", "pass@k", "SWE-style tasks (Python, JS/TS)", "terminal-style tasks"],
     sections: [
       {
         heading: "Context",
@@ -401,6 +406,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "rl-environment-state-verifiers",
+    team: "Team project. This page covers the method and the parts I worked on.",
     stage: "RL environments",
     title: "RL environment tasks with verifiers that check state, not stories",
     outcome:
