@@ -404,7 +404,7 @@ export const caseStudies: CaseStudy[] = [
     stage: "RL environments",
     title: "RL environment tasks with verifiers that check state, not stories",
     outcome:
-      "Agent tasks on simulated enterprise platforms, scored by SQL checks on the final database state and validated against three frontier model families.",
+      "Agent tasks on simulated enterprise platforms, scored by SQL checks on the final database state and run against Claude, GPT and Gemini models.",
     role: "Task and verifier engineer, pod lead",
     period: "2025 to 2026",
     stack: ["SQL", "SQLite", "JSON test harnesses", "tool-call validators", "Docker", "Python"],
@@ -471,7 +471,7 @@ export const caseStudies: CaseStudy[] = [
               </li>
               <li>
                 <strong>Model-breaking prompts.</strong> Tasks designed to find real weaknesses,
-                run three times each against three frontier model families.
+                run three times each against Claude, GPT and Gemini models.
               </li>
             </ul>
             <Flow

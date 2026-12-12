@@ -1,6 +1,6 @@
 {
   "name": "Anthony Nana Yaw Atta-Konadu",
-  "headline": "AI Engineer | LLM Training Data, Evaluations and RL Environments | Full-Stack Engineer | PMP",
+  "headline": "AI Engineer: LLM Training Data, Evaluations and RL Environments | AI Agents | 6 Years Full-Stack | PMP",
   "contact": {
     "name": "Anthony Nana Yaw Atta-Konadu",
     "location": "Accra, Ghana (remote)",
@@ -8,7 +8,7 @@
     "linkedin": "linkedin.com/in/anthonyattakonadu",
     "github": "github.com/95wordsmith"
   },
-  "summary": "AI engineer with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environments for models from frontier AI labs, and leading the contributor pods that deliver them. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
+  "summary": "AI engineer with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environment tasks for AI agents and coding models from frontier AI labs, and leading the contributor pods that deliver them. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
   "skills": [
     {
       "group": "Training and data",
@@ -16,11 +16,11 @@
     },
     {
       "group": "Evaluation and benchmarks",
-      "items": "LLM evaluation, rubric design, LLM-as-judge, pass@k calibration, failure taxonomies, SWE-style and terminal-style agent benchmarks, web-agent evaluation"
+      "items": "LLM evaluation, rubric design, LLM-as-judge, difficulty calibration (pass@k), failure taxonomies, SWE-style and terminal-style agent benchmarks, web-agent evaluation"
     },
     {
       "group": "RL and environments",
-      "items": "RL environment and task design, SQL state verifiers, JSON test harnesses, tool-call validators, reward and verification logic"
+      "items": "RL environment task design for AI agents, SQL state verifiers, JSON test harnesses, tool-call validators, reward and verification logic"
     },
     {
       "group": "Engineering and deployment",
@@ -28,7 +28,7 @@
     },
     {
       "group": "Leadership",
-      "items": "PMP, Agile, Jira, team leadership, quality gates, contributor onboarding, stakeholder communication"
+      "items": "PMP, project and program delivery, Agile, Jira, team leadership, quality gates, contributor onboarding, stakeholder communication"
     }
   ],
   "experience": [
@@ -39,13 +39,13 @@
       "start": "Sep 2024",
       "end": "Present",
       "bullets": [
-        "Built supervised fine-tuning (SFT) datasets from real open-source repositories for a frontier lab's code assistant; each sample ships as a Docker image with 5+ unit tests that pass on the reference solution and fail on the model's flawed attempt.",
+        "Built supervised fine-tuning (SFT) datasets from open-source repositories for a frontier lab's code assistant; each sample ships as a Docker image with 5+ unit tests that pass on the reference solution and fail on the model's flawed attempt.",
         "Engineered RL environment tasks for tool-using agents on simulated enterprise platforms: golden trajectories, SQL state verifiers, tool-call sequence validators and JSON test harnesses that score runs on final database state.",
-        "Designed binary, independently checkable rubrics mapped to a two-level failure taxonomy across 6 capability areas, used by human reviewers and LLM judges to grade agent trajectories.",
+        "Designed the grading rubrics that human reviewers and LLM judges use to score agent runs: each check is yes or no, verifiable from the response alone, and tagged to one of 6 capability areas in a two-level failure taxonomy.",
         "Authored multi-turn ReAct trajectories (reason, tool call, observation) for SFT of tool-using and web agents, including WebArena-style and OSWorld-style environments, with every final claim traceable to an executed tool output.",
-        "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating real agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
+        "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating genuine agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
         "Evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions (including correctness, instruction following, honesty and safety) to produce ranking data for reward-model training.",
-        "Led cross-functional contributor pods through full delivery cycles: dataset scoping, onboarding, reviewer and calibrator quality gates, and final submission to client research teams."
+        "Led contributor pods delivering training data and evaluation tasks: scoped the work, onboarded contributors, ran reviewer and calibrator quality gates, and submitted to client research teams."
       ]
     },
     {
@@ -80,10 +80,6 @@
     {
       "name": "RL environment platform and JSON verifier suite",
       "detail": "Agent tasks on stateful environments, scored against declarative JSON expectations."
-    },
-    {
-      "name": "ERP for a solar-energy company",
-      "detail": "Next.js, Prisma, PostgreSQL and NextAuth; role-based access, invoice tracking and a revenue dashboard."
     }
   ],
   "education": [

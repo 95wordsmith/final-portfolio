@@ -91,8 +91,8 @@ export const notes: Note[] = [
   {
     slug: "what-makes-a-rubric-gradeable",
     title: "What makes a rubric gradeable",
-    date: "2026-11-20",
-    dateLabel: "Nov 2026",
+    date: "2026-12-01",
+    dateLabel: "Dec 2026",
     summary:
       "If two graders can read an item differently, the disagreement ends up in your results.",
     minutes: 3,
@@ -162,8 +162,8 @@ export const notes: Note[] = [
   {
     slug: "model-failure-or-task-defect",
     title: "Model failure or task defect? Triage before you count",
-    date: "2026-11-05",
-    dateLabel: "Nov 2026",
+    date: "2026-12-01",
+    dateLabel: "Dec 2026",
     summary:
       "A failed run has three possible owners. Only one of them is the model.",
     minutes: 3,

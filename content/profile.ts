@@ -7,9 +7,9 @@ export const site = {
   name: "Anthony Atta-Konadu",
   fullName: "Anthony Nana Yaw Atta-Konadu",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://anthony-portfolio-nu.vercel.app",
-  title: "Anthony Atta-Konadu · AI engineer: training data, evals, RL environments",
+  title: "Anthony Atta-Konadu | AI engineer: training data, evals, RL environments",
   description:
-    "AI engineer in Ghana working across the model lifecycle: fine-tuning datasets, LLM evaluations and RL environments for frontier-lab models, backed by six years of full-stack engineering and a PMP.",
+    "AI engineer in Ghana building fine-tuning datasets, LLM evaluations and RL environments for frontier-lab models and AI agents, backed by six years of full-stack engineering and a PMP.",
   location: "Accra, Ghana",
   email: "95attakayny@gmail.com",
   links: {
@@ -78,14 +78,9 @@ export const sideBuilds = [
       "A Cursor-style coding agent that runs entirely on local models through Ollama. No code leaves the machine.",
   },
   {
-    name: "Agentic RL environment platform",
+    name: "RL environment platform and JSON verifier suite",
     detail:
-      "A platform for defining agent tasks against stateful environments and scoring the resulting trajectories.",
-  },
-  {
-    name: "JSON verifier suite",
-    detail:
-      "Test harnesses that check an agent’s final state against declarative JSON expectations.",
+      "Agent tasks defined against stateful environments, with test harnesses that check the final state against declarative JSON expectations.",
   },
   {
     name: "Google Calendar agent",

@@ -40,7 +40,7 @@ const lifecycle = [
   {
     stage: "Deployment",
     title: "Products and delivery",
-    text: "Six years of full-stack engineering: React, Next.js, Node.js, PostgreSQL, Docker. Shipping to real users.",
+    text: "Six years of full-stack engineering: React, Next.js, Node.js, PostgreSQL, Docker. Client applications in production.",
     href: "/work/erp-solar-company",
     link: "ERP case study",
     core: false,
@@ -81,8 +81,8 @@ export default function Home() {
         <p className="specifics">
           AI engineer at Turing since 2024. I design <strong>fine-tuning datasets</strong>,{" "}
           <strong>rubrics and benchmarks</strong>, and <strong>RL environments with state verifiers</strong> for
-          models built by frontier AI labs, and I lead the contributor teams that deliver them. Before that, six
-          years shipping full-stack products.
+          models and AI agents built by frontier AI labs, and I lead the contributor teams that deliver them.
+          Before that, six years shipping full-stack products. PMP certified.
         </p>
         <div className="actions">
           <a className="button" href="#work">
@@ -153,8 +153,8 @@ export default function Home() {
       <section className="section" id="lifecycle" aria-labelledby="lifecycle-h">
         <SectionHead num="02" title="Across the model lifecycle" id="lifecycle-h" />
         <p className="section-intro">
-          Most engineers see one stage of how a model is made. I have worked in each of these, and most of my
-          recent work sits in the first four.
+          I do not train the models. I build what goes into training and what measures what comes out, and I
+          have shipped software to production. This is where my work sits along the way.
         </p>
         <ol className="lifecycle">
           {lifecycle.map((s) => (
@@ -239,7 +239,7 @@ export default function Home() {
         <SectionHead num="06" title="Contact" id="contact-h" />
         <p className="section-intro">
           I am looking for AI engineering roles in training data, evaluation and RL environments, and for
-          technical project or program roles leading that kind of work. Remote, or with relocation.
+          technical project or program roles leading that kind of work. Remote.
         </p>
         <p className="contact-line">
           <a href={`mailto:${site.email}`}>{site.email}</a>

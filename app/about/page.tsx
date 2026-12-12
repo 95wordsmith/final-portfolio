@@ -14,7 +14,7 @@ export default function About() {
     <article className="container">
       <header className="article-head">
         <p className="crumb">About</p>
-        <h1>An engineer who has worked at every stage of how a model gets made.</h1>
+        <h1>An engineer who works on what models learn from and how they are measured.</h1>
       </header>
       <div className="article-body">
         <section>
@@ -31,8 +31,8 @@ export default function About() {
           <div className="prose">
             <p>
               I started in 2018 as a front-end engineer on two e-commerce platforms, where I learned what it
-              costs when a page is slow or a payment fails. In 2019 I joined Scratchcode Academy and spent five
-              years as a senior engineer leading small teams that built client applications end to end: React
+              costs when a page is slow or a payment fails. In 2019 I joined Scratchcode Academy and spent more
+              than five years as a senior engineer leading small teams that built client applications end to end: React
               and Next.js in front, Node.js and PostgreSQL behind.
             </p>
             <p>
@@ -40,7 +40,7 @@ export default function About() {
               earned the PMP the same year. I wanted to run delivery properly, not by instinct.
             </p>
             <p>
-              In 2024 I moved to AI work, and the two halves of my background turned out to fit. Building
+              In 2024 I moved to AI work, and both parts of my background apply to it. Building
               training data and evaluations is software engineering with an unusual customer: every sample,
               rubric and verifier has to be correct, reproducible and checkable by a machine. And producing it
               at volume is a delivery problem, with contributors to onboard, quality gates to hold and a
@@ -78,7 +78,7 @@ export default function About() {
               </li>
             </ul>
             <p>
-              Remote, or on site with relocation. The best way to reach me is{" "}
+              Remote. The best way to reach me is{" "}
               <a href={`mailto:${site.email}`}>{site.email}</a>. My <Link href="/resume">resume is here</Link>.
             </p>
           </div>
