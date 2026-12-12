@@ -30,7 +30,7 @@ Runtime dependencies went from 19 to 3. First-load JavaScript is 87 to 101 KB.
 | Item | Old | New |
 | --- | --- | --- |
 | Positioning | "Full-Stack Software Engineer And Project Manager" | AI engineer across training data, evaluation and RL environments |
-| Current role | Not present | AI Engineer, Turing, Sep 2024 to Present |
+| Current role | Not present | AI Engineer Team Lead, Turing, Sep 2024 to Present |
 | Scratchcode Academy | "03/19-01/21: FT, 01/21-PRESENT" | Senior Software Engineer, Mar 2019 to Sep 2024 |
 | "M.I.S Officer, Ghana Free Zones Authority (01/21-PRESENT)" | Shown as a current job | Removed. Not on the resume or in the brief. See question C1. |
 | Decentpak dates | 08/18-03/19 | Aug 2018 to Mar 2019 (unchanged) |
@@ -49,7 +49,7 @@ Runtime dependencies went from 19 to 3. First-load JavaScript is 87 to 101 KB.
 
 ### Retired project
 
-The ERP project (Iskus) is treated as the retired demo because it was the only project on the site and the only one with a live link. Confirm in question D1.
+The ERP project (Iskus) is the retired demo (confirmed by Anthony, 12 Dec 2026).
 
 - Removed: the "Click to Visit" button, the guest username and password printed in the modal, and the login URL with credentials in the query string.
 - Kept and expanded: full case study at `/work/erp-solar-company` (context, what I built, architecture, outcome, lessons).

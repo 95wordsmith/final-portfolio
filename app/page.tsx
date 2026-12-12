@@ -79,7 +79,7 @@ export default function Home() {
           I build the data, evaluations and environments that frontier models are trained and measured on.
         </p>
         <p className="specifics">
-          AI engineer at Turing since 2024. I design <strong>fine-tuning datasets</strong>,{" "}
+          AI engineer and team lead at Turing since 2024. I design <strong>fine-tuning datasets</strong>,{" "}
           <strong>rubrics and benchmarks</strong>, and <strong>RL environments with state verifiers</strong> for
           models and AI agents built by frontier AI labs, and I lead the contributor teams that deliver them.
           Before that, six years shipping full-stack products. PMP certified.
@@ -95,7 +95,7 @@ export default function Home() {
         <dl className="hero-facts">
           <div>
             <dt>Now</dt>
-            <dd>AI Engineer, Turing (remote)</dd>
+            <dd>AI Engineer Team Lead, Turing (remote)</dd>
           </div>
           <div>
             <dt>Based</dt>

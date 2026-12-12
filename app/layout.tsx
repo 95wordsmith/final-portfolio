@@ -61,7 +61,7 @@ const personJsonLd = {
   name: site.fullName,
   alternateName: site.name,
   url: site.url,
-  jobTitle: "AI Engineer",
+  jobTitle: "AI Engineer Team Lead",
   worksFor: { "@type": "Organization", name: "Turing" },
   address: { "@type": "PostalAddress", addressLocality: "Accra", addressCountry: "GH" },
   sameAs: [site.links.github, site.links.linkedin],

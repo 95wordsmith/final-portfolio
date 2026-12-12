@@ -30,13 +30,13 @@ export type Role = {
 
 export const experience: Role[] = [
   {
-    title: "AI Engineer",
+    title: "AI Engineer Team Lead",
     company: "Turing",
     place: "Remote",
     start: "Sep 2024",
     end: "Present",
     summary:
-      "Training data, evaluations and RL environments for models built by frontier AI labs. I write the tasks, the verifiers and the guidelines, and I lead the contributor pods that deliver them through review and calibration.",
+      "Training data, evaluations and RL environments for models built by frontier AI labs. I write the tasks, the verifiers and the playbooks with the labs’ research teams, and I lead and calibrate the contributor teams that deliver them.",
   },
   {
     title: "Senior Software Engineer",

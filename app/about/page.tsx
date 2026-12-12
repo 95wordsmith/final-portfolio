@@ -21,7 +21,7 @@ export default function About() {
           <h2>Where I am</h2>
           <div className="prose">
             <p>
-              I live in Accra, Ghana, and work remotely as an AI Engineer at Turing, on projects for frontier AI
+              I live in Accra, Ghana, and work remotely as an AI Engineer Team Lead at Turing, on projects for frontier AI
               labs. My working day overlaps comfortably with Europe and with the US east coast.
             </p>
           </div>
