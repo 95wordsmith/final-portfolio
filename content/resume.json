@@ -1,0 +1,93 @@
+{
+  "name": "Anthony Nana Yaw Atta-Konadu",
+  "headline": "AI Engineer | LLM Training Data, Evaluations and RL Environments | Full-Stack Engineer | PMP",
+  "contact": {
+    "name": "Anthony Nana Yaw Atta-Konadu",
+    "location": "Accra, Ghana (remote)",
+    "email": "95attakayny@gmail.com",
+    "linkedin": "linkedin.com/in/anthonyattakonadu",
+    "github": "github.com/95wordsmith"
+  },
+  "summary": "AI engineer with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environments for models from frontier AI labs, and leading the contributor pods that deliver them. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
+  "skills": [
+    {
+      "group": "Training and data",
+      "items": "SFT dataset design, agent trajectory design (ReAct), chain-of-thought annotation, annotation guidelines, data validation, RLHF preference data"
+    },
+    {
+      "group": "Evaluation and benchmarks",
+      "items": "LLM evaluation, rubric design, LLM-as-judge, pass@k calibration, failure taxonomies, SWE-style and terminal-style agent benchmarks, web-agent evaluation"
+    },
+    {
+      "group": "RL and environments",
+      "items": "RL environment and task design, SQL state verifiers, JSON test harnesses, tool-call validators, reward and verification logic"
+    },
+    {
+      "group": "Engineering and deployment",
+      "items": "Python, TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, REST, GraphQL"
+    },
+    {
+      "group": "Leadership",
+      "items": "PMP, Agile, Jira, team leadership, quality gates, contributor onboarding, stakeholder communication"
+    }
+  ],
+  "experience": [
+    {
+      "title": "AI Engineer",
+      "company": "Turing",
+      "place": "Remote",
+      "start": "Sep 2024",
+      "end": "Present",
+      "bullets": [
+        "Built supervised fine-tuning (SFT) datasets from real open-source repositories for a frontier lab's code assistant; each sample ships as a Docker image with 5+ unit tests that pass on the reference solution and fail on the model's flawed attempt.",
+        "Engineered RL environment tasks for tool-using agents on simulated enterprise platforms: golden trajectories, SQL state verifiers, tool-call sequence validators and JSON test harnesses that score runs on final database state.",
+        "Designed binary, independently checkable rubrics mapped to a two-level failure taxonomy across 6 capability areas, used by human reviewers and LLM judges to grade agent trajectories.",
+        "Authored multi-turn ReAct trajectories (reason, tool call, observation) for SFT of tool-using and web agents, including WebArena-style and OSWorld-style environments, with every final claim traceable to an executed tool output.",
+        "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating real agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
+        "Evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions (including correctness, instruction following, honesty and safety) to produce ranking data for reward-model training.",
+        "Led cross-functional contributor pods through full delivery cycles: dataset scoping, onboarding, reviewer and calibrator quality gates, and final submission to client research teams."
+      ]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Scratchcode Academy",
+      "place": "Accra, Ghana",
+      "start": "Mar 2019",
+      "end": "Sep 2024",
+      "bullets": [
+        "Led a team of designers, developers and consultants delivering client web applications from requirements to production, with responsibility for architecture, code review and release.",
+        "Designed Node.js (Express) services with REST, GraphQL and WebSocket APIs over PostgreSQL and MongoDB, added Redis caching, and containerized deployments with Docker in CI/CD.",
+        "Built React and Next.js interfaces with Redux and React Query, using client-side caching, optimistic updates and lazy loading to speed up page loads."
+      ]
+    },
+    {
+      "title": "Frontend Engineer",
+      "company": "Decentpak Ventures",
+      "place": "Accra, Ghana",
+      "start": "Aug 2018",
+      "end": "Mar 2019",
+      "bullets": [
+        "Led front-end development of two e-commerce platforms with vendor management, medical-query features and secure payments; sales revenue rose 50% after launch.",
+        "Cut page load time by 25% through Webpack bundling, code-splitting and asset optimization."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Local coding agent",
+      "detail": "Cursor-style coding agent that runs entirely on local models through Ollama."
+    },
+    {
+      "name": "RL environment platform and JSON verifier suite",
+      "detail": "Agent tasks on stateful environments, scored against declarative JSON expectations."
+    },
+    {
+      "name": "ERP for a solar-energy company",
+      "detail": "Next.js, Prisma, PostgreSQL and NextAuth; role-based access, invoice tracking and a revenue dashboard."
+    }
+  ],
+  "education": [
+    "Project Management Professional (PMP), Project Management Institute, 2022",
+    "MSc Project Management, Kwame Nkrumah University of Science and Technology (KNUST), Ghana, 2022"
+  ]
+}

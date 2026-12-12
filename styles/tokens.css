@@ -1,0 +1,95 @@
+/*
+ * Design tokens. Single source of truth for colour, type, space and shape.
+ * Light values are the default. Dark values apply when the system prefers
+ * dark (unless the visitor chose light) or when [data-theme="dark"] is set.
+ * Contrast ratios for every text/background pair are recorded in
+ * DESIGN_SYSTEM.md.
+ */
+
+:root {
+  /* Neutrals: warm off-white and off-black, never pure #fff / #000 */
+  --bg: #fafaf8;
+  --surface: #f2f1ed;
+  --rule: #dddbd3;
+  --text: #1a1a18;
+  --text-muted: #5e5d57;
+
+  /* Single accent */
+  --accent: #0f6b5c;
+  --accent-ink: #0a4f43;
+  --on-accent: #fafaf8;
+
+  /* Status, used rarely */
+  --warn: #8a5a00;
+
+  /* Type. The --font-plex-* variables are set by next/font/local in app/layout.tsx */
+  --font-text: var(--font-plex-sans), "IBM Plex Sans", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-mono: var(--font-plex-mono), "IBM Plex Mono", ui-monospace, "SF Mono",
+    Menlo, monospace;
+
+  /* Scale: 1.200 minor third from 16px */
+  --step--1: 0.833rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.44rem;
+  --step-3: 1.728rem;
+  --step-4: 2.074rem;
+  --step-5: 2.488rem;
+  --line-body: 1.65;
+  --line-tight: 1.2;
+
+  /* Weights: three only */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Space: 4px base */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --space-9: 112px;
+
+  /* Shape */
+  --radius: 4px;
+  --measure: 68ch;
+  --container: 1080px;
+
+  /* Motion */
+  --ease: 160ms ease;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121211;
+    --surface: #1b1b19;
+    --rule: #2e2d2a;
+    --text: #ecebe6;
+    --text-muted: #a09f97;
+    --accent: #4fb8a3;
+    --accent-ink: #7bd0be;
+    --on-accent: #121211;
+    --warn: #d9a441;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #121211;
+  --surface: #1b1b19;
+  --rule: #2e2d2a;
+  --text: #ecebe6;
+  --text-muted: #a09f97;
+  --accent: #4fb8a3;
+  --accent-ink: #7bd0be;
+  --on-accent: #121211;
+  --warn: #d9a441;
+  color-scheme: dark;
+}
