@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { caseStudies, getCaseStudy } from "@/content/work";
+import { ArrowRight } from "@/components/icons";
 
 export function generateStaticParams() {
   return caseStudies.map((c) => ({ slug: c.slug }));
@@ -29,6 +30,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   return (
     <article className="container">
+      <div className="read-progress" aria-hidden="true" />
       <header className="article-head">
         <p className="crumb">
           <Link href="/#work">Work</Link> / {c.stage}
@@ -59,7 +61,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
       <div className="article-body">
         {c.sections.map((s) => (
-          <section key={s.heading}>
+          <section key={s.heading} data-reveal>
             <h2>{s.heading}</h2>
             <div className="prose">{s.body}</div>
           </section>
@@ -76,7 +78,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         )}
         {next ? (
           <Link className="link" href={`/work/${next.slug}`}>
-            Next: {next.title}
+            Next: {next.title} <ArrowRight />
           </Link>
         ) : (
           <Link className="link" href="/#work">

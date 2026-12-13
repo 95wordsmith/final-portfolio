@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Moon, Sun } from "./icons";
 
 type Theme = "light" | "dark";
 
@@ -37,6 +38,9 @@ export function ThemeToggle() {
         setTheme(next);
       }}
     >
+      <span className="theme-icon" data-theme-next={next}>
+        {next === "dark" ? <Moon /> : <Sun />}
+      </span>
       {theme === null ? "theme" : next}
     </button>
   );

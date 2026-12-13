@@ -26,6 +26,7 @@ export default function NotePage({ params }: { params: { slug: string } }) {
   if (!n) notFound();
   return (
     <article className="container">
+      <div className="read-progress" aria-hidden="true" />
       <header className="article-head">
         <p className="crumb">
           <Link href="/notes">Notes</Link> / <time dateTime={n.date}>{n.dateLabel}</time> / {n.minutes} min read

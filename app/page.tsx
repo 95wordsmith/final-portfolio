@@ -1,12 +1,27 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SectionHead } from "@/components/blocks";
+import {
+  ArrowDown,
+  ArrowRight,
+  Download,
+  Github,
+  Linkedin,
+  Mail,
+  StageData,
+  StageDeploy,
+  StageEval,
+  StageRl,
+  StageTraining,
+} from "@/components/icons";
 import { caseStudies } from "@/content/work";
 import { notes } from "@/content/notes";
-import { credentials, experience, sideBuilds, site } from "@/content/profile";
+import { credentials, experience, site } from "@/content/profile";
 
 const lifecycle = [
   {
     stage: "Data",
+    Icon: StageData,
     title: "Datasets and guidelines",
     text: "Fine-tuning samples from real repositories, chart-to-code pairs, annotation guidelines and the review gates around them.",
     href: "/work/fine-tuning-data-code-assistant",
@@ -15,6 +30,7 @@ const lifecycle = [
   },
   {
     stage: "Training",
+    Icon: StageTraining,
     title: "Trajectories and feedback",
     text: "ReAct tool-use trajectories, corrected model turns, and ranked comparisons that feed reward models.",
     href: "/work/agent-trajectories-tool-use",
@@ -23,6 +39,7 @@ const lifecycle = [
   },
   {
     stage: "Evaluation",
+    Icon: StageEval,
     title: "Rubrics and benchmarks",
     text: "Binary rubrics, failure taxonomies, difficulty measured by repeated runs, coding and web-agent evaluations.",
     href: "/work/rubrics-and-agent-evals",
@@ -31,6 +48,7 @@ const lifecycle = [
   },
   {
     stage: "RL",
+    Icon: StageRl,
     title: "Environments and verifiers",
     text: "Tasks on simulated platforms, SQL state verifiers, JSON test harnesses, tool-call sequence checks.",
     href: "/work/rl-environment-state-verifiers",
@@ -39,6 +57,7 @@ const lifecycle = [
   },
   {
     stage: "Deployment",
+    Icon: StageDeploy,
     title: "Products and delivery",
     text: "Six years of full-stack engineering: React, Next.js, Node.js, PostgreSQL, Docker. Client applications in production.",
     href: "/work/erp-solar-company",
@@ -74,32 +93,50 @@ export default function Home() {
   return (
     <div className="container">
       <section className="hero" aria-labelledby="hero-name">
-        <h1 id="hero-name">{site.name}</h1>
-        <p className="positioning">
-          I build the data, evaluations and environments that frontier models are trained and measured on.
-        </p>
-        <p className="specifics">
-          AI engineer and team lead at Turing since 2024. I design <strong>fine-tuning datasets</strong>,{" "}
-          <strong>rubrics and benchmarks</strong>, and <strong>RL environments with state verifiers</strong> for
-          models and AI agents built by frontier AI labs, and I lead the contributor teams that deliver them.
-          Before that, six years shipping full-stack products. PMP certified.
-        </p>
-        <div className="actions">
-          <a className="button" href="#work">
-            View work
-          </a>
-          <Link className="button button--quiet" href="/resume">
-            Resume
-          </Link>
+        <div className="hero-text">
+          <h1 id="hero-name">{site.name}</h1>
+          <p className="positioning">
+            I build the data, evaluations and environments that frontier models are trained and measured on.
+          </p>
+          <p className="specifics">
+            AI engineer and team lead. I work on the <strong>fine-tuning datasets</strong>,{" "}
+            <strong>rubrics and benchmarks</strong>, and <strong>RL environments with state verifiers</strong> that
+            frontier AI labs use to improve their models and AI agents, and I lead the contributor teams that
+            deliver them. Six years of full-stack engineering before that. PMP certified.
+          </p>
+          <div className="actions">
+            <a className="button" href="#work">
+              View work <ArrowDown />
+            </a>
+            <Link className="button button--quiet" href="/resume">
+              Resume <ArrowRight />
+            </Link>
+          </div>
         </div>
+        <figure className="hero-photo">
+          <Image
+            src="/anthony.webp"
+            alt="Anthony Atta-Konadu, smiling, in a grey suit."
+            width={750}
+            height={900}
+            priority
+            sizes="(max-width: 760px) 132px, 340px"
+          />
+        </figure>
         <dl className="hero-facts">
           <div>
-            <dt>Now</dt>
-            <dd>AI Engineer Team Lead, Turing (remote)</dd>
+            <dt>Role</dt>
+            <dd>AI Engineer Team Lead</dd>
           </div>
           <div>
             <dt>Based</dt>
-            <dd>Accra, Ghana. Open to remote roles.</dd>
+            <dd>
+              Accra, Ghana.{" "}
+              <span className="available">
+                <span className="pulse" aria-hidden="true" />
+                Open to remote roles
+              </span>
+            </dd>
           </div>
           <div>
             <dt>Background</dt>
@@ -120,7 +157,7 @@ export default function Home() {
         </p>
         <div>
           {caseStudies.map((c) => (
-            <article className="entry" key={c.slug}>
+            <article className="entry" key={c.slug} data-reveal>
               <p className="stage">{c.stage}</p>
               <div>
                 <h3>
@@ -132,21 +169,11 @@ export default function Home() {
                 <p className="summary">{c.outcome}</p>
                 {c.status ? <p className="status">{c.status}</p> : null}
                 <Link className="more link" href={`/work/${c.slug}`}>
-                  Read the case study<span className="sr-only">: {c.title}</span>
+                  Read the case study<span className="sr-only">: {c.title}</span> <ArrowRight />
                 </Link>
               </div>
             </article>
           ))}
-        </div>
-        <div className="split" style={{ marginTop: "var(--space-6)" }}>
-          <h3 className="mono muted">Side builds</h3>
-          <ul className="prose">
-            {sideBuilds.map((s) => (
-              <li key={s.name}>
-                <strong>{s.name}.</strong> {s.detail}
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
@@ -156,14 +183,16 @@ export default function Home() {
           I do not train the models. I build what goes into training and what measures what comes out, and I
           have shipped software to production. This is where my work sits along the way.
         </p>
-        <ol className="lifecycle">
+        <ol className="lifecycle" data-reveal>
           {lifecycle.map((s) => (
             <li key={s.stage} className={s.core ? "is-core" : undefined}>
-              <p className="stage-name">{s.stage}</p>
+              <p className="stage-name">
+                <s.Icon /> {s.stage}
+              </p>
               <h3>{s.title}</h3>
               <p>{s.text}</p>
               <Link className="link" href={s.href}>
-                {s.link}
+                {s.link} <ArrowRight />
               </Link>
             </li>
           ))}
@@ -178,7 +207,7 @@ export default function Home() {
         <SectionHead num="03" title="Experience" id="experience-h" />
         <ol className="timeline">
           {experience.map((r) => (
-            <li key={r.company}>
+            <li key={r.company} data-reveal>
               <p className="when">
                 {r.start} to {r.end}
               </p>
@@ -203,7 +232,7 @@ export default function Home() {
         </p>
         <ul className="plain-list">
           {delivery.map((d) => (
-            <li key={d.label}>
+            <li key={d.label} data-reveal>
               <p className="label">{d.label}</p>
               <p className="body">{d.body}</p>
             </li>
@@ -225,7 +254,7 @@ export default function Home() {
         <SectionHead num="05" title="Notes" id="notes-h" />
         <ul className="notes-list">
           {notes.map((n) => (
-            <li key={n.slug}>
+            <li key={n.slug} data-reveal>
               <p className="when">{n.dateLabel}</p>
               <div>
                 <Link href={`/notes/${n.slug}`}>{n.title}</Link>
@@ -242,17 +271,31 @@ export default function Home() {
           I am looking for AI engineering roles in training data, evaluation and RL environments, and for
           technical project or program roles leading that kind of work. Remote.
         </p>
-        <p className="contact-line">
+        <p className="contact-line" data-reveal>
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
-        <p className="section-intro">
-          Also on <a className="link" href={site.links.linkedin}>LinkedIn</a> and{" "}
-          <a className="link" href={site.links.github}>GitHub</a>. My resume is{" "}
-          <Link className="link" href="/resume">
-            on this site
-          </Link>{" "}
-          and as a <a className="link" href={site.resumePdf}>PDF</a>.
-        </p>
+        <ul className="contact-links" data-reveal>
+          <li>
+            <a href={`mailto:${site.email}`}>
+              <Mail /> Email
+            </a>
+          </li>
+          <li>
+            <a href={site.links.linkedin}>
+              <Linkedin /> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href={site.links.github}>
+              <Github /> GitHub
+            </a>
+          </li>
+          <li>
+            <a href={site.resumePdf}>
+              <Download /> Resume (PDF)
+            </a>
+          </li>
+        </ul>
       </section>
     </div>
   );

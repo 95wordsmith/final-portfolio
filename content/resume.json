@@ -8,7 +8,7 @@
     "linkedin": "linkedin.com/in/anthonyattakonadu",
     "github": "github.com/95wordsmith"
   },
-  "summary": "AI engineer and team lead with 8 years in software. Since 2024 at Turing, building fine-tuning datasets, LLM evaluations and RL environment tasks for AI agents and coding models from frontier AI labs, and leading and calibrating contributor teams of up to 80. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
+  "summary": "AI engineer and team lead with 8 years in software. Builds the fine-tuning datasets, LLM evaluations and RL environment tasks that frontier AI labs use to train and measure their AI agents and coding models, and leads and calibrates contributor teams of up to 80. Earlier, six years as a full-stack engineer (React, Next.js, Node.js). PMP certified, MSc Project Management.",
   "skills": [
     {
       "group": "Training and data",
@@ -45,7 +45,8 @@
         "Authored multi-turn ReAct trajectories (reason, tool call, observation) for SFT of tool-using and web agents, including WebArena-style and OSWorld-style environments, with every final claim traceable to an executed tool output.",
         "Designed model-breaking prompt suites and ran each task 3 times against Claude, GPT and Gemini models, separating genuine agent failures (hallucinated values, wrong tools, skipped steps) from prompt, tool and environment defects.",
         "Contributed Python and JavaScript/TypeScript tasks to SWE-style benchmarks and evaluated coding agents on SWE-style and terminal-style tasks, rating blinded runs on 10 dimensions to produce ranking data for reward-model training.",
-        "Led contributor teams across projects, from pods of up to 8 to calibrating the output of teams of up to 80: scoped work with client research teams, onboarded contributors, and ran reviewer and calibrator quality gates through to delivery."
+        "Led contributor teams across projects, from pods of up to 8 to calibrating the output of teams of up to 80: scoped work with client research teams, onboarded contributors, and ran reviewer and calibrator quality gates through to delivery.",
+        "Developed task playbooks and annotation guidelines with research teams, standardizing multi-turn conversation design, chain-of-thought reasoning and golden-trajectory construction across projects."
       ]
     },
     {
@@ -70,16 +71,6 @@
         "Led front-end development of two e-commerce platforms with vendor management, medical-query features and secure payments; sales revenue rose 50% after launch.",
         "Cut page load time by 25% through Webpack bundling, code-splitting and asset optimization."
       ]
-    }
-  ],
-  "projects": [
-    {
-      "name": "Local coding agent",
-      "detail": "Cursor-style coding agent that runs entirely on local models through Ollama."
-    },
-    {
-      "name": "RL environment platform and JSON verifier suite",
-      "detail": "Agent tasks on stateful environments, scored against declarative JSON expectations."
     }
   ],
   "education": [

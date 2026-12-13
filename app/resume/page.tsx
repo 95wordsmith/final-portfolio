@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import resume from "@/content/resume.json";
 import { site } from "@/content/profile";
 import { PrintButton } from "@/components/print-button";
+import { Download } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -14,7 +15,7 @@ export default function ResumePage() {
     <div className="container resume">
       <div className="resume-tools">
         <a className="button" href={site.resumePdf} download>
-          Download PDF
+          <Download /> Download PDF
         </a>
         <PrintButton />
       </div>
@@ -55,15 +56,6 @@ export default function ResumePage() {
           </ul>
         </section>
       ))}
-
-      <h2>Projects</h2>
-      <ul>
-        {resume.projects.map((p) => (
-          <li key={p.name}>
-            <strong>{p.name}:</strong> {p.detail}
-          </li>
-        ))}
-      </ul>
 
       <h2>Education and certification</h2>
       <ul>

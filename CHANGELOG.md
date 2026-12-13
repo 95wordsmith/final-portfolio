@@ -98,3 +98,14 @@ New site: 12 pages and 4 assets return 200; 16 internal links checked, none brok
 ### Open items
 
 Listed in `output/05_questions_for_anthony.md`: confirm the retired project, approve the technical notes (they show "Draft, under review" and are excluded from search indexing until `NOTES_ARE_DRAFTS` is set to false), supply a photo if wanted, confirm the production URL.
+
+## 13 Dec 2026: photo, icons, motion, employer-neutral copy
+
+Asked for by Anthony after reviewing the first version.
+
+- **Photo restored.** The original portrait is back, in the home hero and on About. I had removed it in the first pass (it was an 8 MB PNG and I chose a text-only hero); that should have been Anthony's call. It is now a 50 KB WebP with reserved dimensions.
+- **Icons added.** A small inline SVG set (`components/icons.tsx`): arrows, mail, LinkedIn, GitHub, download, print, sun and moon, and one per lifecycle stage.
+- **Motion and interactivity added.** Staggered hero load, scroll reveal, hover states on case-study rows, lifecycle stages, nav and links, a pulsing availability dot, an animated theme toggle, and a reading-progress bar on long pages. All off under reduced motion. Rules are in `DESIGN_SYSTEM.md`.
+- **Employer-neutral positioning.** The hero, About page, page metadata and structured data no longer name Turing. They describe the work and who uses it (frontier AI labs). Turing appears only in the Experience section and the resume's Experience.
+- **Side builds removed.** The "Side builds" list (local coding agent, RL environment platform, Calendar agent) is gone from the home page because none is deployed. The ERP case study stays.
+- **Resume page.** The Projects section is gone, matching the PDF.

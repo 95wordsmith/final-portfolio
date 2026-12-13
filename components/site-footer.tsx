@@ -1,4 +1,5 @@
 import { site } from "@/content/profile";
+import { Github, Linkedin, Mail } from "./icons";
 
 // Evaluated at build time, so this is the date of the last deploy.
 const updated = new Date();
@@ -16,13 +17,19 @@ export function SiteFooter() {
         </p>
         <ul>
           <li>
-            <a href={`mailto:${site.email}`}>Email</a>
+            <a href={`mailto:${site.email}`}>
+              <Mail /> Email
+            </a>
           </li>
           <li>
-            <a href={site.links.linkedin}>LinkedIn</a>
+            <a href={site.links.linkedin}>
+              <Linkedin /> LinkedIn
+            </a>
           </li>
           <li>
-            <a href={site.links.github}>GitHub</a>
+            <a href={site.links.github}>
+              <Github /> GitHub
+            </a>
           </li>
         </ul>
       </div>

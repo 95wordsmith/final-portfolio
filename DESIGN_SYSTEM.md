@@ -62,7 +62,7 @@ Each is a class in `site.css`. Markup examples are in the page files named.
 | Component | Class | Rules |
 | --- | --- | --- |
 | Header / nav | `.site-header`, `.site-nav` | Text links on the page background with a hairline beneath. No bar, no logo image. Current section gets a 1px accent underline. Theme toggle is a plain mono text button. |
-| Hero | `.hero` | Name as `h1` (small, muted), one positioning line, one short paragraph, exactly two actions, then a four-item fact row. No image, no animation. |
+| Hero | `.hero` | Name as `h1` (small, muted), one positioning line, one short paragraph, exactly two actions, the portrait in the right column, then a four-item fact row. See "Photo, icons and motion" below. |
 | Buttons | `.button`, `.button--quiet` | Two variants only. Filled accent for the one primary action on a page; outlined for the secondary. 4px radius, 44px minimum height. |
 | Section heading | `.section-head` | Mono number in accent + title + hairline. Numbers are decorative (`aria-hidden`). |
 | Case-study entry | `.entry` | Rule-separated row: lifecycle stage in the label column, then title, mono meta line (role / period / stack), one-sentence outcome, text link. Never a card. Lead with the outcome, not the tools. |
@@ -85,7 +85,7 @@ Each is a class in `site.css`. Markup examples are in the page files named.
 
 - 160ms ease on colour and border changes for hover and focus.
 - One 200ms fade when a page loads.
-- Nothing else moves. `prefers-reduced-motion: reduce` removes both.
+- This was the original rule set. It is extended by "Photo, icons and motion" at the end of this file. `prefers-reduced-motion: reduce` removes both.
 
 ## 6. Do not
 
@@ -100,3 +100,44 @@ Each is a class in `site.css`. Markup examples are in the page files named.
 
 - **Resume PDF**: IBM Plex Sans body, Plex Mono for section labels and date lines, one accent line (the headline) in `#0F6B5C`, hairline rules under section labels. Single column, no tables or images. The Word version uses Calibri so it opens identically on any machine.
 - **LinkedIn banner** (1584 x 396): `#FAFAF8` background, name-free (the profile shows it). Left-aligned, starting about 420px from the left so the profile photo does not cover it: one line in Plex Sans 600, `#1A1A18`: "Training data, evaluations and RL environments for frontier models." Beneath it in Plex Mono, `#5E5D57`: "AI Engineer / Full-stack / PMP". A single 1px `#DDDBD3` rule above the mono line. No photo, pattern or gradient. `public/og.png` in the repo is the same design at 1200 x 630 and can be adapted.
+
+## Photo, icons and motion (added 13 Dec 2026)
+
+These three were added after the first review, when the site read as too bare. The rule for all of them: they support the text, they never compete with it.
+
+### Photo
+
+- One portrait, `public/anthony.webp` (750 x 900, about 50 KB, transparent background). It is the original site photo, cropped and compressed from an 8 MB PNG.
+- Shown in the home hero and at the top of About. Nowhere else.
+- Frame: `--surface` fill, 1px `--rule` border, `--radius` corners, a 3px `--accent` rule along the bottom edge. Because the cut-out is transparent, the frame colour follows the theme.
+- Always rendered with `next/image` and explicit `width`/`height`, so it reserves its space and causes no layout shift. The hero copy is marked `priority`.
+- Desktop: right column of the hero, 320px max. Mobile: 132px wide, above the name.
+
+### Icons
+
+- One set, in `components/icons.tsx`. Inline SVG, 16px grid, 1.5px stroke, round caps, `currentColor`. No icon library, no filled icons, no emoji.
+- An icon always sits beside a text label and is `aria-hidden`. Never an icon alone.
+- Where they are used: button and link arrows, the theme toggle (sun, moon), the five lifecycle stages, contact and footer links (mail, LinkedIn, GitHub, download), print.
+- To add one: draw it on the same grid with the same stroke and export it from the same file.
+
+### Motion
+
+| Effect | Where | Timing |
+| --- | --- | --- |
+| Rise on load | Hero name, positioning, specifics, buttons, photo, facts, staggered | 520ms, 60ms steps |
+| Accent rule draws in | Under the hero photo | 700ms, once |
+| Scroll reveal | Case-study entries, lifecycle, timeline, leadership list, notes, contact (`data-reveal`) | 480ms fade and 12px rise, once |
+| Hover: arrow nudge | Buttons, text links with arrows | 3px, `--ease` |
+| Hover: accent rule | Case-study rows (rule draws in on the left, title turns accent) | 240ms |
+| Hover: stage lights up | Lifecycle stages (marker grows, rule and icon turn accent) | `--ease` |
+| Underline grows | Header nav links | 220ms |
+| Pulse | The "Open to remote roles" dot | 2.4s loop, the only looping animation |
+| Icon turn | Theme toggle on change | 320ms |
+| Reading progress | 2px accent bar at the top of case studies and notes | Scroll-driven, CSS only, hidden where unsupported |
+
+Rules:
+
+- Nothing moves more than 12px, nothing lasts longer than 700ms, and only the availability dot loops.
+- Scroll reveal is progressive enhancement. The hidden state applies only when the `js` class is on `<html>`; without JavaScript everything is visible, and a CSS fallback shows the content after 4 seconds if the observer never runs.
+- `prefers-reduced-motion: reduce` turns all of it off. Print ignores it.
+- No parallax, no scroll-jacking, no cursor effects, no animated backgrounds, no carousels.

@@ -4,6 +4,7 @@ import "@/styles/tokens.css";
 import "@/styles/site.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Reveal } from "@/components/reveal";
 import { site } from "@/content/profile";
 
 // IBM Plex, self-hosted (SIL Open Font License, see app/fonts/OFL-LICENSE.txt).
@@ -53,7 +54,7 @@ export const viewport: Viewport = {
 };
 
 // Applies a saved theme choice before first paint, so there is no flash.
-const themeScript = `try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
+const themeScript = `document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
 
 const personJsonLd = {
   "@context": "https://schema.org",
@@ -62,7 +63,6 @@ const personJsonLd = {
   alternateName: site.name,
   url: site.url,
   jobTitle: "AI Engineer Team Lead",
-  worksFor: { "@type": "Organization", name: "Turing" },
   address: { "@type": "PostalAddress", addressLocality: "Accra", addressCountry: "GH" },
   sameAs: [site.links.github, site.links.linkedin],
   knowsAbout: [
@@ -88,6 +88,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <Reveal />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       </body>
     </html>

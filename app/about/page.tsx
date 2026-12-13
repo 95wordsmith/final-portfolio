@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/content/profile";
 
@@ -14,15 +15,19 @@ export default function About() {
     <article className="container">
       <header className="article-head">
         <p className="crumb">About</p>
-        <h1>An engineer who works on what models learn from and how they are measured.</h1>
+        <div className="about-head">
+          <h1>An engineer who works on what models learn from and how they are measured.</h1>
+          <figure className="hero-photo about-photo">
+            <Image src="/anthony.webp" alt="Anthony Atta-Konadu, smiling, in a grey suit." width={750} height={900} sizes="200px" />
+          </figure>
+        </div>
       </header>
       <div className="article-body">
         <section>
           <h2>Where I am</h2>
           <div className="prose">
             <p>
-              I live in Accra, Ghana, and work remotely as an AI Engineer Team Lead at Turing, on projects for frontier AI
-              labs. My working day overlaps comfortably with Europe and with the US east coast.
+              I live in Accra, Ghana, and work remotely as an AI Engineer Team Lead on projects for frontier AI labs. My working day overlaps comfortably with Europe and with the US east coast.
             </p>
           </div>
         </section>

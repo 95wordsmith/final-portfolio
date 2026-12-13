@@ -70,20 +70,3 @@ export const credentials = [
     detail: "Kwame Nkrumah University of Science and Technology (KNUST), Kumasi",
   },
 ];
-
-export const sideBuilds = [
-  {
-    name: "Local coding agent",
-    detail:
-      "A Cursor-style coding agent that runs entirely on local models through Ollama. No code leaves the machine.",
-  },
-  {
-    name: "RL environment platform and JSON verifier suite",
-    detail:
-      "Agent tasks defined against stateful environments, with test harnesses that check the final state against declarative JSON expectations.",
-  },
-  {
-    name: "Google Calendar agent",
-    detail: "An AI agent that reads and manages a calendar through tool calls.",
-  },
-];
