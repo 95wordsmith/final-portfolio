@@ -110,3 +110,4 @@ Asked for by Anthony after reviewing the first version.
 - **Side builds removed.** The "Side builds" list (local coding agent, RL environment platform, Calendar agent) is gone from the home page because none is deployed. The ERP case study stays.
 - **Resume page.** The Projects section is gone, matching the PDF.
 - **Three roles up front.** The hero now reads "Software engineer, AI engineer and project manager", and a new first section, "What I do", gives each role its own column with proof and a link. About, the contact line, the page title, description and structured data say the same. Sections are renumbered 01 to 07.
+- **Agent loop animation.** A looping figure under the roles shows one agent step (reason, act, observe, verify) with a trace that fills in as a dot moves along the track. CSS only, pauses on hover, static under reduced motion.

@@ -137,7 +137,7 @@ These three were added after the first review, when the site read as too bare. T
 
 Rules:
 
-- Nothing moves more than 12px, nothing lasts longer than 700ms, and only the availability dot loops.
+- Nothing moves more than 12px, nothing lasts longer than 700ms, and only two things loop: the availability dot and the agent loop figure.
 - Scroll reveal is progressive enhancement. The hidden state applies only when the `js` class is on `<html>`; without JavaScript everything is visible, and a CSS fallback shows the content after 4 seconds if the observer never runs.
 - `prefers-reduced-motion: reduce` turns all of it off. Print ignores it.
 - No parallax, no scroll-jacking, no cursor effects, no animated backgrounds, no carousels.
@@ -145,3 +145,7 @@ Rules:
 ### Roles block (added 13 Dec 2026)
 
 `.roles`: three equal columns on the home page, one per role. Each has a 36px bordered icon tile, an `h3`, one sentence, three mono proof lines separated by hairlines, and one arrow link. A 2px accent rule draws across the top on hover and the icon tile fills with the accent. One column on mobile. Use it only for the three roles; it is not a general card grid.
+
+### Agent loop figure (added 13 Dec 2026)
+
+`components/agent-loop.tsx`, shown once, under the roles on the home page. Four nodes (Reason, Act, Observe, Verify) on a hairline track; an accent dot travels node to node while a four-line mono trace appears in step. One cycle is 8 seconds, it pauses on hover, and it is CSS only. With reduced motion it is a static diagram with the whole trace visible. It is hidden from screen readers and described by its caption. The trace is an invented example; never put real task content in it. This and the availability dot are the only two looping animations on the site. Do not add a third.

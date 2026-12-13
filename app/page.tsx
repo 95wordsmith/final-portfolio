@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { AgentLoop } from "@/components/agent-loop";
 import { SectionHead } from "@/components/blocks";
 import {
   ArrowDown,
@@ -205,6 +206,7 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        <AgentLoop />
       </section>
 
       <section className="section" id="work" aria-labelledby="work-h">
