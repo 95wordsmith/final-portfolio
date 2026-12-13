@@ -16,7 +16,7 @@ export default function About() {
       <header className="article-head">
         <p className="crumb">About</p>
         <div className="about-head">
-          <h1>An engineer who works on what models learn from and how they are measured.</h1>
+          <h1>Software engineer, AI engineer and project manager.</h1>
           <figure className="hero-photo about-photo">
             <Image src="/anthony.webp" alt="Anthony Atta-Konadu, smiling, in a grey suit." width={750} height={900} sizes="200px" />
           </figure>
@@ -27,7 +27,7 @@ export default function About() {
           <h2>Where I am</h2>
           <div className="prose">
             <p>
-              I live in Accra, Ghana, and work remotely as an AI Engineer Team Lead on projects for frontier AI labs. My working day overlaps comfortably with Europe and with the US east coast.
+              I live in Accra, Ghana, and work remotely. I am a software engineer, an AI engineer and a certified project manager, and at the moment I do all three on projects for frontier AI labs. My working day overlaps comfortably with Europe and with the US east coast.
             </p>
           </div>
         </section>
@@ -71,15 +71,20 @@ export default function About() {
         <section>
           <h2>What I am looking for</h2>
           <div className="prose">
-            <p>Two kinds of role, and I would be glad to do either:</p>
+            <p>Three kinds of role, and I would be glad to do any of them:</p>
             <ul>
+              <li>
+                <strong>Software engineering</strong>: full-stack product work in TypeScript, React, Next.js,
+                Node.js and Python.
+              </li>
               <li>
                 <strong>AI engineering</strong> on training data, evaluation, benchmarks, RL environments or
                 agentic systems.
               </li>
               <li>
-                <strong>Technical project or program management</strong> for teams doing that work, where it
-                helps that the person running delivery has done the engineering.
+                <strong>Project or program management</strong> for AI training and evaluation programs, and
+                for projects that bring AI into a company’s products and services, where it helps that the
+                person running delivery has done the engineering.
               </li>
             </ul>
             <p>

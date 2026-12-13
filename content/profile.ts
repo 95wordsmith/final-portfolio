@@ -7,9 +7,9 @@ export const site = {
   name: "Anthony Atta-Konadu",
   fullName: "Anthony Nana Yaw Atta-Konadu",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://anthony-portfolio-nu.vercel.app",
-  title: "Anthony Atta-Konadu | AI engineer: training data, evals, RL environments",
+  title: "Anthony Atta-Konadu | Software Engineer, AI Engineer, Project Manager",
   description:
-    "AI engineer in Ghana building fine-tuning datasets, LLM evaluations and RL environments for frontier-lab models and AI agents, backed by six years of full-stack engineering and a PMP.",
+    "Software engineer, AI engineer and PMP-certified project manager in Ghana. Full-stack web applications since 2018, and training data, evaluations and RL environments used by frontier AI labs to improve their models.",
   location: "Accra, Ghana",
   email: "95attakayny@gmail.com",
   links: {

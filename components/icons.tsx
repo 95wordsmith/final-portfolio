@@ -119,3 +119,27 @@ export const StageDeploy = () => (
     <path d="M2 3.500h12v7H2zM5.500 13.500h5M8 10.500v3" />
   </Svg>
 );
+
+/* The three roles */
+export const RoleSoftware = () => (
+  <Svg>
+    <path d="M5.5 4.5L2 8l3.5 3.5M10.5 4.5L14 8l-3.5 3.5M9 3l-2 10" />
+  </Svg>
+);
+
+export const RoleAi = () => (
+  <Svg>
+    <circle cx="8" cy="8" r="2" />
+    <circle cx="3" cy="3.5" r="1.25" />
+    <circle cx="13" cy="3.5" r="1.25" />
+    <circle cx="3" cy="12.5" r="1.25" />
+    <circle cx="13" cy="12.5" r="1.25" />
+    <path d="M4 4.4l2.500 2.200M12 4.400L9.500 6.600M4 11.600l2.500-2.200M12 11.600L9.500 9.400" />
+  </Svg>
+);
+
+export const RoleProject = () => (
+  <Svg>
+    <path d="M2.500 2.500h11v11h-11zM6 2.500v11M10 2.500v11M2.500 6.500H6M6 9.500h4M10 5.500h3.500" />
+  </Svg>
+);

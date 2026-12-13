@@ -8,6 +8,9 @@ import {
   Github,
   Linkedin,
   Mail,
+  RoleAi,
+  RoleProject,
+  RoleSoftware,
   StageData,
   StageDeploy,
   StageEval,
@@ -17,6 +20,33 @@ import {
 import { caseStudies } from "@/content/work";
 import { notes } from "@/content/notes";
 import { credentials, experience, site } from "@/content/profile";
+
+const roles = [
+  {
+    Icon: RoleSoftware,
+    name: "Software engineer",
+    text: "Full-stack web applications since 2018, from data model to deployment. I have led the teams that shipped them and I still write the code.",
+    proof: ["React, Next.js, Node.js, TypeScript, Python", "PostgreSQL, MongoDB, Redis, Docker", "E-commerce, client applications, an ERP"],
+    href: "/work/erp-solar-company",
+    link: "A product I shipped",
+  },
+  {
+    Icon: RoleAi,
+    name: "AI engineer",
+    text: "I build the training data, evaluations and RL environments that frontier AI labs use to improve their models and AI agents.",
+    proof: ["Fine-tuning datasets and agent trajectories", "Rubrics, benchmarks, LLM-as-judge", "RL environment tasks and state verifiers"],
+    href: "/work/rl-environment-state-verifiers",
+    link: "How I build verifiers",
+  },
+  {
+    Icon: RoleProject,
+    name: "Project manager",
+    text: "I run AI training and evaluation programs, and projects that bring AI into a company’s products and services.",
+    proof: ["PMP, MSc Project Management", "Teams from 5 to 80 people", "Playbooks, onboarding, quality gates"],
+    href: "#leadership",
+    link: "How I run delivery",
+  },
+];
 
 const lifecycle = [
   {
@@ -96,13 +126,14 @@ export default function Home() {
         <div className="hero-text">
           <h1 id="hero-name">{site.name}</h1>
           <p className="positioning">
-            I build the data, evaluations and environments that frontier models are trained and measured on.
+            Software engineer, AI engineer and project manager.
           </p>
           <p className="specifics">
-            AI engineer and team lead. I work on the <strong>fine-tuning datasets</strong>,{" "}
-            <strong>rubrics and benchmarks</strong>, and <strong>RL environments with state verifiers</strong> that
-            frontier AI labs use to improve their models and AI agents, and I lead the contributor teams that
-            deliver them. Six years of full-stack engineering before that. PMP certified.
+            I have shipped web applications since 2018, built the{" "}
+            <strong>training data, evaluations and RL environments</strong> that frontier AI labs use to improve
+            their models, and led the teams that deliver both. I can take any of the three seats:{" "}
+            <strong>write the software</strong>, <strong>do the AI engineering</strong>, or{" "}
+            <strong>run the project</strong>.
           </p>
           <div className="actions">
             <a className="button" href="#work">
@@ -125,8 +156,8 @@ export default function Home() {
         </figure>
         <dl className="hero-facts">
           <div>
-            <dt>Role</dt>
-            <dd>AI Engineer Team Lead</dd>
+            <dt>Roles</dt>
+            <dd>Software Engineer. AI Engineer. Project Manager.</dd>
           </div>
           <div>
             <dt>Based</dt>
@@ -149,8 +180,35 @@ export default function Home() {
         </dl>
       </section>
 
+      <section className="section" id="roles" aria-labelledby="roles-h">
+        <SectionHead num="01" title="What I do" id="roles-h" />
+        <p className="section-intro">
+          Three roles, one person. I have the experience and the qualifications for each, and each makes me
+          better at the other two.
+        </p>
+        <ul className="roles" data-reveal>
+          {roles.map((r) => (
+            <li key={r.name}>
+              <span className="role-icon" aria-hidden="true">
+                <r.Icon />
+              </span>
+              <h3>{r.name}</h3>
+              <p>{r.text}</p>
+              <ul className="role-proof mono">
+                {r.proof.map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+              <Link className="link" href={r.href}>
+                {r.link} <ArrowRight />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="section" id="work" aria-labelledby="work-h">
-        <SectionHead num="01" title="Selected work" id="work-h" />
+        <SectionHead num="02" title="Selected work" id="work-h" />
         <p className="section-intro">
           Five case studies, in the order a model meets the work: data, training, evaluation, RL, then a shipped
           product. Client projects are described without names.
@@ -178,7 +236,7 @@ export default function Home() {
       </section>
 
       <section className="section" id="lifecycle" aria-labelledby="lifecycle-h">
-        <SectionHead num="02" title="Across the model lifecycle" id="lifecycle-h" />
+        <SectionHead num="03" title="Across the model lifecycle" id="lifecycle-h" />
         <p className="section-intro">
           I do not train the models. I build what goes into training and what measures what comes out, and I
           have shipped software to production. This is where my work sits along the way.
@@ -204,7 +262,7 @@ export default function Home() {
       </section>
 
       <section className="section" id="experience" aria-labelledby="experience-h">
-        <SectionHead num="03" title="Experience" id="experience-h" />
+        <SectionHead num="04" title="Experience" id="experience-h" />
         <ol className="timeline">
           {experience.map((r) => (
             <li key={r.company} data-reveal>
@@ -224,7 +282,7 @@ export default function Home() {
       </section>
 
       <section className="section" id="leadership" aria-labelledby="leadership-h">
-        <SectionHead num="04" title="Leadership and delivery" id="leadership-h" />
+        <SectionHead num="05" title="Leadership and delivery" id="leadership-h" />
         <p className="section-intro">
           I have led teams in both halves of my career: designers, developers and consultants on client software,
           and contributor teams producing data for AI labs. There I started with pods of up to 8 and went on to
@@ -251,7 +309,7 @@ export default function Home() {
       </section>
 
       <section className="section" id="notes" aria-labelledby="notes-h">
-        <SectionHead num="05" title="Notes" id="notes-h" />
+        <SectionHead num="06" title="Notes" id="notes-h" />
         <ul className="notes-list">
           {notes.map((n) => (
             <li key={n.slug} data-reveal>
@@ -266,10 +324,10 @@ export default function Home() {
       </section>
 
       <section className="section" id="contact" aria-labelledby="contact-h">
-        <SectionHead num="06" title="Contact" id="contact-h" />
+        <SectionHead num="07" title="Contact" id="contact-h" />
         <p className="section-intro">
-          I am looking for AI engineering roles in training data, evaluation and RL environments, and for
-          technical project or program roles leading that kind of work. Remote.
+          I am open to software engineering, AI engineering and project management roles, including managing
+          AI training programs and AI integration projects. Remote.
         </p>
         <p className="contact-line" data-reveal>
           <a href={`mailto:${site.email}`}>{site.email}</a>

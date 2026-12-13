@@ -141,3 +141,7 @@ Rules:
 - Scroll reveal is progressive enhancement. The hidden state applies only when the `js` class is on `<html>`; without JavaScript everything is visible, and a CSS fallback shows the content after 4 seconds if the observer never runs.
 - `prefers-reduced-motion: reduce` turns all of it off. Print ignores it.
 - No parallax, no scroll-jacking, no cursor effects, no animated backgrounds, no carousels.
+
+### Roles block (added 13 Dec 2026)
+
+`.roles`: three equal columns on the home page, one per role. Each has a 36px bordered icon tile, an `h3`, one sentence, three mono proof lines separated by hairlines, and one arrow link. A 2px accent rule draws across the top on hover and the icon tile fills with the accent. One column on mobile. Use it only for the three roles; it is not a general card grid.

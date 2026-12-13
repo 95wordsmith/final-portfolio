@@ -109,3 +109,4 @@ Asked for by Anthony after reviewing the first version.
 - **Employer-neutral positioning.** The hero, About page, page metadata and structured data no longer name Turing. They describe the work and who uses it (frontier AI labs). Turing appears only in the Experience section and the resume's Experience.
 - **Side builds removed.** The "Side builds" list (local coding agent, RL environment platform, Calendar agent) is gone from the home page because none is deployed. The ERP case study stays.
 - **Resume page.** The Projects section is gone, matching the PDF.
+- **Three roles up front.** The hero now reads "Software engineer, AI engineer and project manager", and a new first section, "What I do", gives each role its own column with proof and a link. About, the contact line, the page title, description and structured data say the same. Sections are renumbered 01 to 07.
