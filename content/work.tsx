@@ -19,6 +19,7 @@ export type CaseStudy = {
   role: string;
   period: string;
   stack: string[];
+  status?: string;
   team?: string;
   sections: { heading: string; body: ReactNode }[];
 };
