@@ -19,8 +19,6 @@ export type CaseStudy = {
   role: string;
   period: string;
   stack: string[];
-  status?: string;
-  /** Shown under the lede. Client projects were team efforts. */
   team?: string;
   sections: { heading: string; body: ReactNode }[];
 };
@@ -553,7 +551,6 @@ export const caseStudies: CaseStudy[] = [
     role: "Sole engineer: data model, API, interface, deployment",
     period: "Oct 2023 to Jun 2024",
     stack: ["Next.js", "Prisma", "PostgreSQL", "NextAuth", "Recharts", "TanStack Table", "Vercel"],
-    status: "Live demo retired",
     sections: [
       {
         heading: "Context",

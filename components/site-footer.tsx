@@ -9,11 +9,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container">
         <p>
-          &copy; {updated.getFullYear()} {site.name}. Last updated{" "}
-          <time dateTime={updated.toISOString().slice(0, 10)}>
-            {updated.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
-          </time>
-          .
+          &copy; {updated.getFullYear()} {site.name}
         </p>
         <ul>
           <li>
